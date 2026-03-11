@@ -1,0 +1,6 @@
+@Mission10_Meek_HostAddress = http://localhost:5126
+
+GET {{Mission10_Meek_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
