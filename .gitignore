@@ -31,3 +31,8 @@ dist-ssr
 .
 vue-ssr-cache
 .vs
+
+# Debug and Build files
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/

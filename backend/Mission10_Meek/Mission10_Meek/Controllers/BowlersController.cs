@@ -46,19 +46,3 @@ public record BowlerDto(
     string? BowlerZip,
     string? BowlerPhoneNumber
 );
-backend/Mission10_Meek/Mission10_Meek/Data/BowlingLeagueContext.cs
-backend/Mission10_Meek/Mission10_Meek/Data/BowlingLeagueContext.cs
-New
-+10
--0
-
-using Microsoft.EntityFrameworkCore;
-using Mission10_Meek.Models;
-
-namespace Mission10_Meek.Data;
-
-public class BowlingLeagueContext(DbContextOptions<BowlingLeagueContext> options) : DbContext(options)
-{
-    public DbSet<Bowler> Bowlers => Set<Bowler>();
-    public DbSet<Team> Teams => Set<Team>();
-}
