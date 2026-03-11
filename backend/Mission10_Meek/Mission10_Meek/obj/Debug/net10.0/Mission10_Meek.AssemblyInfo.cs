@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Mission10_Meek")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+63e0da628f8cd991a41c6bbd182647961f8789c3")]
 [assembly: System.Reflection.AssemblyProductAttribute("Mission10_Meek")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Mission10_Meek")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
