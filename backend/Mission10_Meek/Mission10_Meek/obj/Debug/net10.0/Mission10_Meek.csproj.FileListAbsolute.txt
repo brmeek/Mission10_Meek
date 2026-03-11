@@ -1,0 +1,9 @@
+C:\Users\meekb\source\repos\Mission10_Meek\backend\Mission10_Meek\Mission10_Meek\obj\Debug\net10.0\Mission10_Meek.csproj.AssemblyReference.cache
+C:\Users\meekb\source\repos\Mission10_Meek\backend\Mission10_Meek\Mission10_Meek\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\meekb\source\repos\Mission10_Meek\backend\Mission10_Meek\Mission10_Meek\obj\Debug\net10.0\Mission10_Meek.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\meekb\source\repos\Mission10_Meek\backend\Mission10_Meek\Mission10_Meek\obj\Debug\net10.0\Mission10_Meek.AssemblyInfoInputs.cache
+C:\Users\meekb\source\repos\Mission10_Meek\backend\Mission10_Meek\Mission10_Meek\obj\Debug\net10.0\Mission10_Meek.AssemblyInfo.cs
+C:\Users\meekb\source\repos\Mission10_Meek\backend\Mission10_Meek\Mission10_Meek\obj\Debug\net10.0\Mission10_Meek.csproj.CoreCompileInputs.cache
+C:\Users\meekb\source\repos\Mission10_Meek\backend\Mission10_Meek\Mission10_Meek\obj\Debug\net10.0\Mission10_Meek.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\meekb\source\repos\Mission10_Meek\backend\Mission10_Meek\Mission10_Meek\obj\Debug\net10.0\Mission10_Meek.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\meekb\source\repos\Mission10_Meek\backend\Mission10_Meek\Mission10_Meek\obj\Debug\net10.0\Mission10_Meek.sourcelink.json
